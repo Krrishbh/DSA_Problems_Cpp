@@ -1,0 +1,18 @@
+0000000000000000000000000000000000000000 58849e8c37c8dc2d6daa752505026afef35d3e0a Krrish <lali27jais@gmail.com> 1798390339 +0530	commit (initial): Add Greedy
+58849e8c37c8dc2d6daa752505026afef35d3e0a 58849e8c37c8dc2d6daa752505026afef35d3e0a Krrish <lali27jais@gmail.com> 1798390574 +0530	reset: moving to HEAD
+58849e8c37c8dc2d6daa752505026afef35d3e0a 58849e8c37c8dc2d6daa752505026afef35d3e0a Krrish <lali27jais@gmail.com> 1798390707 +0530	reset: moving to HEAD
+58849e8c37c8dc2d6daa752505026afef35d3e0a de6ee05b014e0c736bc41b7c22eb5f1aa9a30990 Krrish <lali27jais@gmail.com> 1798390782 +0530	commit: Add Greedy problems
+de6ee05b014e0c736bc41b7c22eb5f1aa9a30990 de6ee05b014e0c736bc41b7c22eb5f1aa9a30990 Krrish <lali27jais@gmail.com> 1798391066 +0530	reset: moving to HEAD
+de6ee05b014e0c736bc41b7c22eb5f1aa9a30990 de6ee05b014e0c736bc41b7c22eb5f1aa9a30990 Krrish <lali27jais@gmail.com> 1798391158 +0530	reset: moving to HEAD
+de6ee05b014e0c736bc41b7c22eb5f1aa9a30990 25861b4e11ea29e7aaf385ae4c3c117f4049106c Krrish <lali27jais@gmail.com> 1798391424 +0530	commit: Add Greedy Problems
+25861b4e11ea29e7aaf385ae4c3c117f4049106c 62b20af397a0a305273bff473f2cd6615b809ef3 Krrish <lali27jais@gmail.com> 1798391451 +0530	commit: Add Readme.md
+62b20af397a0a305273bff473f2cd6615b809ef3 3e2a097836cf215e325ec460880eae073a7412ec Krrish <lali27jais@gmail.com> 1798446705 +0530	commit: Add Tree part-1
+3e2a097836cf215e325ec460880eae073a7412ec eac8b95ef6520e161a114dbff0e860c54bcb207d Krrish <lali27jais@gmail.com> 1798446803 +0530	commit: Add Tree Part-2
+eac8b95ef6520e161a114dbff0e860c54bcb207d bd814e7c7eaad844b631dd0d0fb031f8bcae98e9 Krrish <lali27jais@gmail.com> 1798652683 +0530	commit: Add binary tree part 3
+bd814e7c7eaad844b631dd0d0fb031f8bcae98e9 52122b2f2f25fb8116e2dfd6033ec6dab7783cb7 Krrish <lali27jais@gmail.com> 1798653528 +0530	commit: Merge GitHub and local repository
+52122b2f2f25fb8116e2dfd6033ec6dab7783cb7 db7e96f418ce4c19d8b3398975bb6be99cc6bcdc Krrish <lali27jais@gmail.com> 1798653918 +0530	pull origin main --rebase (start): checkout db7e96f418ce4c19d8b3398975bb6be99cc6bcdc
+db7e96f418ce4c19d8b3398975bb6be99cc6bcdc 3e59b90f908625a2f0e8a5ed75a17f1400f9a509 Krrish <lali27jais@gmail.com> 1798653919 +0530	pull origin main --rebase (pick): Add binary tree part 3
+3e59b90f908625a2f0e8a5ed75a17f1400f9a509 692a74202ea7c95462078d251d40c8cc715882d3 Krrish <lali27jais@gmail.com> 1798654093 +0530	commit: Resolve merge conflicts
+692a74202ea7c95462078d251d40c8cc715882d3 692a74202ea7c95462078d251d40c8cc715882d3 Krrish <lali27jais@gmail.com> 1798654147 +0530	rebase (finish): returning to refs/heads/main
+692a74202ea7c95462078d251d40c8cc715882d3 3752aff21ded27883e6be39468afc0e4dc08fcee Krrish <lali27jais@gmail.com> 1798654301 +0530	commit: Remove exe files from Git tracking
+3752aff21ded27883e6be39468afc0e4dc08fcee 3752aff21ded27883e6be39468afc0e4dc08fcee Krrish <lali27jais@gmail.com> 1798654471 +0530	reset: moving to HEAD
