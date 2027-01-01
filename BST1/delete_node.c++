@@ -60,7 +60,9 @@ Node* delNode(Node* root, int val){
         }
         // 2. root has one child
         if(root->left == NULL && root->right==NULL){
-            return root->left!=NULL?root->left:root->right;
+           Node* temp = root->left !=NULL?root->left:root->right;
+                delete root;
+                return temp;
         }
         // 3. root with both child
         Node* IS = inorderSuccessor(root->right);
